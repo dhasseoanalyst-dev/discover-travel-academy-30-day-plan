@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discover Travel Academy 30-day SEO plan</title>
+<meta name="claude:search" content="A minimal single-page SEO audit and 30-day plan of action for a travel training academy website, with two views: the plan and a task tracker. The plan shows Search Console findings, audit issues, searches to win, who does what and a four-week timeline in which the homepage design starts in week 3. The tracker lists every task by week with owner and status, and progress bars.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#111214);--sf:light-dark(#f6f7f8,#18191c);--ink:light-dark(#15171a,#ececee);--mu:light-dark(#686d74,#9a9ea6);--ln:light-dark(#e6e7ea,#26282c);--ac:light-dark(#1e4fd8,#6f93ff);--acs:light-dark(#e8eefc,#1b2440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.w{max-width:1040px;margin:0 auto;padding:0 max(24px,4vw)}
+h1,h2,h3{font-weight:500;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;max-width:18ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
+h3{font-size:17px;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+.mu{color:var(--mu)}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:13px}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+header.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-weight:500;font-size:15px}.brand span{color:var(--mu)}
+nav.tabs{display:flex;gap:2px;background:var(--sf);padding:3px;border-radius:10px}
+nav.tabs a{font-size:14px;font-weight:500;color:var(--mu);text-decoration:none;padding:7px 16px;border-radius:8px;min-height:36px;display:flex;align-items:center}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px #0000001a}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+section{padding:72px 0;border-top:1px solid var(--ln)}
+.eh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;margin-bottom:36px}
+.eh p{max-width:60ch}
+@media(max-width:760px){.eh{grid-template-columns:minmax(0,1fr);gap:12px}section{padding:52px 0}}
+.hero{padding:88px 0 64px}
+.hero .lede{font-size:18px;color:var(--mu);max-width:62ch;margin-top:22px}
+.meta{margin-bottom:28px;color:var(--mu)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ln);margin-top:56px}
+.stats div{padding:20px 20px 0 0}
+.stats b{display:block;font-weight:500;font-size:28px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:var(--mu)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{padding-bottom:16px}}
+.tl{margin-top:56px}
+.tl-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.tl-seg{height:6px;border-radius:3px;background:var(--ln);overflow:hidden}
+.tl-seg i{display:block;height:100%;width:0;background:var(--ac);transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.tl-lab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.tl-lab button{all:unset;cursor:pointer;border-radius:6px;padding:2px 0}
+.tl-lab b{display:block;font-weight:500;font-size:14px}
+.tl-lab span{font-size:13px;color:var(--mu)}
+.tl-note{margin-top:14px;font-size:13px;color:var(--mu)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font:500 14px Geist,sans-serif;color:var(--mu);background:none;border:1px solid var(--ln);border-radius:99px;padding:0 14px;min-height:36px;cursor:pointer}
+.chip[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.op{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) 72px;gap:20px;align-items:center;padding:16px 0;border-top:1px solid var(--ln)}
+.op .q{font-weight:500}
+.op .n{font-size:14px;color:var(--mu)}
+.bar{height:4px;background:var(--ln);border-radius:2px;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.pos{text-align:right}
+.pos b{font-weight:500;font-size:18px;font-variant-numeric:tabular-nums}
+.pos span{display:block;font-size:12px;color:var(--mu)}
+.op p{grid-column:1/-1;color:var(--mu);font-size:15px;margin-top:-6px}
+@media(max-width:640px){.op{grid-template-columns:minmax(0,1fr) 64px}.op .bw{grid-column:1/-1;grid-row:2}}
+details{border-top:1px solid var(--ln)}
+details:last-child{border-bottom:1px solid var(--ln)}
+summary{list-style:none;cursor:pointer;padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mu);font-weight:400;font-size:20px;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mu);padding:0 0 18px;max-width:68ch}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.roles p{color:var(--mu);margin-top:8px;font-size:15px}
+@media(max-width:760px){.roles{grid-template-columns:minmax(0,1fr);gap:24px}}
+.wk{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;padding:28px 0;border-top:1px solid var(--ln)}
+.wk .when{color:var(--mu)}
+.wk h3{font-size:19px;margin-bottom:12px}
+.wk ul{margin:0;padding:0;list-style:none}
+.wk li{padding:5px 0 5px 20px;position:relative}
+.wk li::before{content:"";position:absolute;left:2px;top:14px;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--mu)}
+.wk li.ms{font-weight:500}.wk li.ms::before{background:var(--ac);border-color:var(--ac)}
+.wk .del{margin-top:12px;font-size:15px;color:var(--mu)}
+.wk .del b{color:var(--ink);font-weight:500}
+@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr);gap:8px}}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:14px 0;border-top:1px solid var(--ln);vertical-align:top}
+th{font-weight:500;font-size:13px;color:var(--mu);border-top:0;padding-top:0}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:16px}
+td small{display:block;font-size:14px;color:var(--mu)}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 32px}
+.out div{padding:14px 0;border-top:1px solid var(--ln)}
+.trk-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:32px}
+.big{font-size:clamp(48px,6vw,72px);font-weight:500;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.sum{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--mu);margin-top:28px}
+.sum b{color:var(--ink);font-weight:500}
+.sync{font-size:13px;color:var(--mu);margin-top:10px}
+.filters{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;margin:40px 0 8px}
+.grp{margin-top:36px}
+.grp-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:12px}
+.grp-h .pg{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mu);white-space:nowrap}
+.grp-h .pg .bar{width:96px;margin:0}
+.grp-h .pg .bar i{background:var(--ac)}
+.task{display:grid;grid-template-columns:minmax(0,1fr) 140px auto;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--ln)}
+.task .t{font-size:15px}
+.task.done .t{color:var(--mu)}
+.task .t em{font-style:normal;font-size:12px;font-weight:500;color:var(--ac);margin-right:8px}
+.own{font-size:13px;color:var(--mu)}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:8px;overflow:hidden}
+.seg button{font:500 13px Geist,sans-serif;background:none;border:0;color:var(--mu);padding:0 10px;min-height:34px;cursor:pointer;border-left:1px solid var(--ln)}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed=true]{color:var(--ink);background:var(--sf)}
+.seg button[aria-pressed=true][data-s=done]{color:#fff;background:var(--ac)}
+.seg button[aria-pressed=true][data-s=doing]{color:var(--ac);background:var(--acs)}
+.seg button:disabled{cursor:default}
+@media(max-width:700px){.task{grid-template-columns:minmax(0,1fr) auto}.task .own{grid-column:1;grid-row:2;margin-top:-8px}.task .seg{grid-column:2;grid-row:1/3}.seg button{padding:0 8px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;border-radius:8px;transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{border-top:1px solid var(--ln);padding:32px 0 48px;font-size:14px;color:var(--mu)}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:inherit}
+[hidden]{display:none!important}
+.view{animation:fade .35s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sev{font:500 12px "Geist Mono",ui-monospace,monospace;color:var(--mu);border:1px solid var(--ln);border-radius:6px;padding:2px 8px;white-space:nowrap;align-self:center}
+.sev.h{color:var(--ac);border-color:var(--ac)}
+summary span.tt{flex:1}
+summary{align-items:center}
+.callout{margin-top:32px;padding:20px 24px;background:var(--acs);border-radius:12px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
+.callout b{font-weight:600}
+.callout .mono{color:var(--ac);padding-top:2px}
+.hs{counter-reset:hs;margin-top:8px}
+.hs li{list-style:none;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--ln)}
+.hs li::before{counter-increment:hs;content:counter(hs,decimal-leading-zero);font:400 13px "Geist Mono",monospace;color:var(--mu);padding-top:3px}
+.hs b{font-weight:500;display:block}
+.hs span{color:var(--mu);font-size:15px}
+.hs{padding:0;margin:0}
+</style></head><body>
+
+<header class="top"><div class="w">
+<div class="brand">Discover Travel Academy <span>· SEO plan</span></div>
+<nav class="tabs" aria-label="Views"><a href="#plan" id="nav-plan">Plan</a><a href="#tracker" id="nav-tracker">Tracker</a></nav>
+</div></header>
+
+<main id="v-plan" class="view">
+<div class="w"><div class="hero">
+<p class="meta mono">discovertravelacademy.com · December 2026 · Prepared by Growth Strategist</p>
+<h1>Make Discover Travel Academy the name people find when they search for a travel course.</h1>
+<p class="lede">Google barely knows the site yet. Only one of the seven courses has its own page, and Search Console is reading a sitemap from an address that no longer works. In weeks 1 and 2 we fix the basics and map every course to the searches students make. From week 3 our design vendor starts the new homepage. We give you its complete SEO structure: sections, headings, content, internal links and schema.</p>
+<div class="tl" aria-label="Four-week timeline with progress from the tracker">
+<div class="tl-row" id="tl-bars"></div>
+<div class="tl-lab" id="tl-labs"></div>
+<p class="tl-note" id="tl-note">Progress comes from the tracker.</p>
+</div>
+<div class="stats">
+<div><b>8</b><span>Clicks from Google, all for the academy's name</span></div>
+<div><b>1 of 7</b><span>Courses with a page of their own</span></div>
+<div><b>9 of 16</b><span>Pages with no main heading (H1)</span></div>
+<div><b>100</b><span>Images with no alt text</span></div>
+</div>
+</div></div>
+
+<section id="today"><div class="w">
+<div class="eh"><h2>Where the site stands</h2><p class="mu">Search Console has data from 11 December 2026 only, so we crawled every page of the site and both subdomains as well.</p></div>
+<table>
+<thead><tr><th>Measure</th><th>Today</th></tr></thead>
+<tbody>
+<tr><td>Times shown in Google<small>11–15 December 2026</small></td><td>53</td></tr>
+<tr><td>Clicks from Google<small>Searches for "discover travel academy" and similar</small></td><td>8</td></tr>
+<tr><td>Sitemap submitted in Search Console<small>multi.discovertravelacademy.com, which no longer loads. The real sitemap isn't submitted</small></td><td>Wrong</td></tr>
+<tr><td>Pages in the real sitemap<small>3 of them are copies of a sample blog post</small></td><td>16</td></tr>
+<tr><td>Courses with their own page<small>Air Ticketing, Visa, AI, Travelpreneur 2.0, Travel Consultant and Operations Executive have none</small></td><td>1 of 7</td></tr>
+</tbody></table>
+<p class="mu" style="margin-top:24px;max-width:68ch">One good sign: Google already shows the homepage near the top for "travel and tourism courses in Chennai" (position 1.8), "ticketing course near me" (1) and "diploma in travel and tourism" (5). There are only a handful of views so far, but it shows Google sees the academy as relevant.</p>
+</div></section>
+
+<section id="issues"><div class="w">
+<div class="eh"><h2>What the audit found</h2><p class="mu">Ordered by impact. "High" items hold the site back from ranking at all; we fix them in weeks 1 and 2.</p></div>
+<div id="iss"></div>
+</div></section>
+
+<section id="wins"><div class="w">
+<div class="eh"><h2>Searches to win</h2><p class="mu">What future students and travel entrepreneurs type into Google, and the page that will answer each one. Full keyword research with search volumes comes in week 1.</p></div>
+<table>
+<thead><tr><th>Search</th><th>Page that wins it</th></tr></thead>
+<tbody id="kw"></tbody></table>
+</div></section>
+
+<section id="home"><div class="w">
+<div class="eh"><h2>The new homepage</h2><p class="mu">Our design vendor starts the homepage in week 3. By the end of week 2 we prepare its full SEO structure, so the design is built around what Google and students need. Nothing has to be redone later for SEO.</p></div>
+<ol class="hs">
+<li><div><b>Hero with a clear H1</b><span>Says what the academy is and where, for example "Travel and tourism courses in Chennai", with one main button to enquire.</span></div></li>
+<li><div><b>All seven courses</b><span>One card for each course, linking to its own page on the main site, with duration and who it's for.</span></div></li>
+<li><div><b>Why Discover Travel Academy</b><span>Karthik Ramesh and Triumph Holidays' experience, practical training and mentorship.</span></div></li>
+<li><div><b>Results and proof</b><span>Student success stories, convocations, Google reviews and numbers you can back up.</span></div></li>
+<li><div><b>How it works</b><span>Enquire, choose a course, learn, get certified, start your career or agency.</span></div></li>
+<li><div><b>FAQs</b><span>Fees, duration, eligibility, certification and placement, written for Google and AI answers.</span></div></li>
+<li><div><b>Contact and location</b><span>Vadapalani, Chennai address, map, phone and WhatsApp, matching the Google Business Profile.</span></div></li>
+</ol>
+<div class="callout"><span class="mono">We provide</span><p>For each section: the headings, the written content, the internal links, image alt text, the title and meta description, and the schema code. Our design vendor handles the look and the layout.</p></div>
+</div></section>
+
+<section id="roles"><div class="w">
+<div class="eh"><h2>Who does what</h2></div>
+<div class="roles">
+<div><h3>Growth Strategist</h3><p>Audit, technical fixes, keyword map, homepage SEO structure, course page content, schema, blog, Google Business Profile and reviews.</p></div>
+<div><h3>Design vendor</h3><p>Provided by us. Designs and builds the new homepage from week 3, following our SEO structure, with our review before it goes live.</p></div>
+<div><h3>Discover Travel Academy</h3><p>WordPress and Google Analytics access is already shared. Course details, student stories and photos, and feedback on content.</p></div>
+</div>
+</div></section>
+
+<section id="weeks"><div class="w">
+<div class="eh"><h2>Week by week</h2><p class="mu">Filled dots are milestones. Each week ends with a deliverable you can review. Live status is in the tracker.</p></div>
+<div id="wks"></div>
+</div></section>
+
+<section id="needs"><div class="w">
+<div class="eh"><h2>What we need from you</h2><p class="mu">Everything else is on our side.</p></div>
+<table>
+<thead><tr><th>What</th><th>By when</th></tr></thead>
+<tbody>
+<tr><td>Details for all seven courses: syllabus, duration, fees, eligibility, certificate and next batch dates</td><td>Week 2</td></tr>
+<tr><td>Decision on the mastery and learn subdomains: which pages should rank in Google</td><td>Week 2</td></tr>
+<tr><td>Feedback on the homepage design</td><td>Week 3</td></tr>
+<tr><td>Student success stories, class and event photos, and video testimonials</td><td>Week 3</td></tr>
+<tr><td>Feedback on the course page content</td><td>Week 4</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="result"><div class="w">
+<div class="eh"><h2>After 30 days</h2></div>
+<div class="out">
+<div>Search Console reading the right sitemap, and every enquiry from Google tracked</div>
+<div>The new homepage designed to our SEO structure</div>
+<div>A page for each of the seven courses, ready to rank</div>
+<div>The sample posts gone and the first four real blog articles live</div>
+<div>Google Business Profile and reviews running every week</div>
+</div>
+</div></section>
+</main>
+
+<main id="v-tracker" class="view" hidden>
+<div class="w" style="padding-top:72px;padding-bottom:72px">
+<div class="trk-head">
+<div><p class="mono mu" style="margin-bottom:14px">Tracker</p><h1 style="max-width:none">Plan progress</h1></div>
+<div class="big" id="pct">0%</div>
+</div>
+<div class="tl" style="margin-top:0"><div class="tl-row" id="tl-bars2"></div><div class="tl-lab" id="tl-labs2"></div></div>
+<div class="sum" id="sum"></div>
+<p class="sync" id="sync">Loading saved status…</p>
+<div class="filters">
+<div class="chips" role="group" aria-label="Filter by status" id="fs">
+<button class="chip" aria-pressed="true" data-v="all">All</button><button class="chip" aria-pressed="false" data-v="todo">To do</button><button class="chip" aria-pressed="false" data-v="doing">In progress</button><button class="chip" aria-pressed="false" data-v="done">Done</button>
+</div>
+<div class="chips" role="group" aria-label="Filter by owner" id="fo">
+<button class="chip" aria-pressed="true" data-v="all">Everyone</button><button class="chip" aria-pressed="false" data-v="gs">Growth Strategist</button><button class="chip" aria-pressed="false" data-v="des">Design vendor</button><button class="chip" aria-pressed="false" data-v="dta">DTA team</button>
+</div>
+</div>
+<div id="groups"></div>
+</div>
+</main>
+
+<footer><div class="w"><span>Growth Strategist · <a href="https://growthstrategist.in">growthstrategist.in</a></span><span>+91 63801 45336 · dhasseoanalyst@gmail.com</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const iss=[
+['h','Search Console reads the wrong sitemap','The only sitemap submitted is multi.discovertravelacademy.com/sitemap_index.xml. That subdomain no longer loads (it fails with a security error), and Google last read it in January. The real sitemap, discovertravelacademy.com/sitemap_index.xml, has never been submitted.'],
+['h','Six of the seven courses have no page Google can rank','Air Ticketing Mastery, Visa Xpert Blueprint, AI for Travel Business, Travelpreneur 2.0, Travel Consultant and Operations Executive are only cards. Their buttons go to /courses/ or the mastery subdomain. A student searching "air ticketing course in Chennai" has nothing to land on.'],
+['h','No page targets "travel and tourism course in Chennai"','The homepage H1 is just "Discover Travel Academy", and Chennai only appears in the footer address. Courses, About, Contact and six other pages have no H1 at all.'],
+['h','The academy\'s name is spelled two ways','Every page title says "Discovery Travel Academy", but the brand, logo and social profiles say "Discover Travel Academy". Google and AI tools may treat them as two different names.'],
+['m','The one course page sends mixed signals','The URL and title say Travelpreneur Mastery, the H1 says "Travelpreneur Launchpad", and the meta description is only "Discover Travel Academy (DTA)".'],
+['m','The blog holds three copies of a sample post','"Visa-Free Countries for Indians: Sample 1, 2 and 3" are the same article three times. It is duplicate content, and it is written for tourists, not for people looking for a course.'],
+['m','Schema doesn\'t describe an academy','Pages are marked up as "Article", there is no EducationalOrganization or LocalBusiness schema on the homepage, and no Course schema. These are what help Google, and AI answers, show courses, location and reviews.'],
+['m','Pages that shouldn\'t be in Google are open to it','The internship thank-you page and the blog category page are indexable and add nothing for searchers.'],
+['l','Heavy pages and missing alt text','The homepage loads 37 scripts and 43 stylesheets (Elementor), and the Courses page took 6 seconds in one test. 100 of 203 images have no alt text.'],
+['l','Small details that cost trust','The footer still says © 2024, "Visa Xpert Bluprint" is misspelled, the latest event listed is from December 2025, and the mastery landing page has no meta description.']];
+const SEV={h:'High',m:'Medium',l:'Low'};
+$('iss').innerHTML=iss.map(([s,a,b])=>`<details><summary><span class="tt">${esc(a)}</span><span class="sev ${s==='h'?'h':''}">${SEV[s]}</span></summary><p>${esc(b)}</p></details>`).join('');
+
+const kw=[['"travel and tourism course in Chennai", "travel course near me"','Homepage'],['"air ticketing course in Chennai", "IATA course Chennai"','Air Ticketing Mastery'],['"visa consultant course", "visa processing training"','Visa Xpert Blueprint'],['"how to start a travel agency in India", "travel business course"','Travelpreneur Mastery and a blog guide'],['"travel consultant course", "jobs in the travel industry"','Travel Consultant'],['"tour operations course", "travel operations executive"','Operations Executive'],['"AI for travel agents"','AI for Travel Business'],['"travel and tourism internship in Chennai"','Internship page']];
+$('kw').innerHTML=kw.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('');
+
+const OWN={gs:'Growth Strategist',des:'Design vendor',dta:'DTA team'};
+const weeks=[
+{s:'Fix the basics',d:'Days 1–7',h:'Audit fixes, tracking and research',del:'SEO audit, fixed Search Console setup and the keyword research',tasks:[
+['w1a','SEO audit of every page and both subdomains','gs',1],['w1b','WordPress admin and Google Analytics access received','dta'],['w1c','Submit the real sitemap in Search Console and remove the old multi. sitemap','gs'],['w1d','Enquiry tracking in Google Analytics: form, WhatsApp and phone clicks','gs'],['w1e','Fix the name to "Discover Travel Academy" in every page title','gs'],['w1f','Remove the three sample blog posts and keep the thank-you page out of Google','gs'],['w1g','Keyword research: travel and tourism, air ticketing and IATA, visa, travel business, travel consultant courses','gs'],['w1h','Competitor benchmark: Institute of Airlines & Travel Agencies, Orient Flights, PTC Aviation, Air Grace','gs']]},
+{s:'Homepage structure',d:'Days 8–14',h:'Keyword map and homepage SEO structure',del:'Keyword map, course page template and the homepage SEO structure',tasks:[
+['w2a','Site structure: a page for each of the seven courses, plus blog categories','gs'],['w2b','Keyword map: one target search per page','gs'],['w2c','On-page fixes on the live site: H1s, titles, meta descriptions and alt text','gs'],['w2d','Course page template: outcomes, syllabus, duration, fees, batches, FAQs and Course schema','gs'],['w2e','Details for all seven courses','dta'],['w2f','Decision on the mastery and learn subdomains','dta'],['w2g','Homepage SEO structure handed to our design vendor: sections, headings, content, links and schema','gs',1]]},
+{s:'Homepage design',d:'Days 15–21',h:'Homepage design starts',del:'Homepage design reviewed and the course page content written',tasks:[
+['w3a','Our design vendor starts the new homepage, using our SEO structure','des',1],['w3b','SEO review of the homepage design','gs'],['w3g','Feedback on the homepage design','dta'],['w3c','Content for the six missing course pages','gs'],['w3d','Schema: EducationalOrganization and LocalBusiness on the homepage, Course on each course page','gs'],['w3e','Google Business Profile: category, services for each course, photos and weekly posts','gs'],['w3f','Student success stories, class and event photos','dta']]},
+{s:'Pages live',d:'Days 22–30',h:'Course pages, content and review',del:'Course pages live, homepage ready to launch and the month 2 plan',tasks:[
+['w4a','Course pages published and linked from the homepage and /courses/','gs',1],['w4b','Feedback on the course page content','dta'],['w4c','Homepage design built and checked by us before it goes live','des'],['w4d','First four blog articles: becoming a travel agent, IATA course guide, travel agency licence in India, careers in travel','gs'],['w4e','Speed fixes: image sizes and unused scripts','gs'],['w4f','Review process: ask every batch for a Google review','gs'],['w4g','30-day review call and the month 2 plan','gs']]}];
+const BASE={w1a:'done',w1b:'done'};
+let st=Object.assign({},BASE),fs='all',fo='all',db=null,canWrite=true;
+
+$('wks').innerHTML=weeks.map((w,i)=>`<div class="wk" id="wk${i}"><div><div class="mono mu">Week ${i+1}</div><div class="when">${w.d}</div></div><div><h3>${esc(w.h)}</h3><ul>${w.tasks.map(t=>`<li class="${t[3]?'ms':''}">${esc(t[1])}</li>`).join('')}</ul><p class="del"><b>Deliverable:</b> ${esc(w.del)}</p></div></div>`).join('');
+
+const prog=w=>w.tasks.reduce((a,x)=>a+(st[x[0]]==='done'?1:st[x[0]]==='doing'?.5:0),0)/w.tasks.length;
+function drawTL(bars,labs,jump){
+  $(bars).innerHTML=weeks.map(()=>'<div class="tl-seg"><i></i></div>').join('');
+  $(labs).innerHTML=weeks.map((w,i)=>`<button data-i="${i}"><b>Week ${i+1}</b><span>${esc(w.s)}</span></button>`).join('');
+  $(labs).querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.i));
+}
+drawTL('tl-bars','tl-labs',i=>$('wk'+i).scrollIntoView({behavior:'smooth'}));
+drawTL('tl-bars2','tl-labs2',i=>{const g=$('g'+i);if(g)g.scrollIntoView({behavior:'smooth'})});
+function fillTL(){['tl-bars','tl-bars2'].forEach(id=>$(id).querySelectorAll('i').forEach((el,i)=>el.style.width=(prog(weeks[i])*100)+'%'))}
+
+function render(){
+  const all=weeks.flatMap(w=>w.tasks),n=all.length,c={todo:0,doing:0,done:0};
+  all.forEach(t=>c[st[t[0]]||'todo']++);
+  const pct=Math.round(weeks.reduce((a,w)=>a+prog(w)*w.tasks.length,0)/n*100);
+  $('pct').textContent=pct+'%';
+  $('sum').innerHTML=`<span><b>${c.done}</b> done</span><span><b>${c.doing}</b> in progress</span><span><b>${c.todo}</b> to do</span><span><b>${n}</b> tasks</span>`;
+  $('tl-note').textContent=`Overall progress ${pct}%, from the tracker.`;
+  $('groups').innerHTML=weeks.map((w,i)=>{
+    const rows=w.tasks.filter(t=>(fs==='all'||(st[t[0]]||'todo')===fs)&&(fo==='all'||t[2]===fo));
+    if(!rows.length)return '';
+    const p=Math.round(prog(w)*100);
+    return `<div class="grp" id="g${i}"><div class="grp-h"><h3>Week ${i+1} · ${esc(w.h)}</h3><div class="pg"><div class="bar"><i style="width:${p}%"></i></div>${p}%</div></div>${rows.map(t=>{const s=st[t[0]]||'todo';return `<div class="task ${s}" data-id="${t[0]}"><div class="t">${t[3]?'<em>Milestone</em>':''}${esc(t[1])}</div><div class="own">${OWN[t[2]]}</div><div class="seg" role="group" aria-label="Status">${[['todo','To do'],['doing','In progress'],['done','Done']].map(([k,l])=>`<button data-s="${k}" aria-pressed="${s===k}"${canWrite?'':' disabled'}>${l}</button>`).join('')}</div></div>`}).join('')}</div>`}).join('')||'<p class="mu" style="margin-top:36px">No tasks match these filters.</p>';
+  fillTL();
+}
+function chips(id,set){$(id).querySelectorAll('.chip').forEach(c=>c.onclick=()=>{$(id).querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));set(c.dataset.v);render()})}
+chips('fs',v=>fs=v);chips('fo',v=>fo=v);
+
+const LS='dta-30day-tracker';
+let tt;function toast(m){const e=$('toast');e.textContent=m;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600)}
+$('groups').addEventListener('click',async e=>{
+  const b=e.target.closest('.seg button');if(!b||!canWrite)return;
+  const id=b.closest('.task').dataset.id,s=b.dataset.s,prev=st[id]||'todo';if(s===prev)return;
+  st[id]=s;render();
+  if(!window.claude){try{localStorage.setItem(LS,JSON.stringify(st));toast('Saved in this browser')}catch(_){toast('Changed on this screen only.')}return}
+  if(!db){toast('Changed on this screen only. Sign in to Claude to save it.');return}
+  try{await db.doc('tasks/'+id).set({status:s});toast('Saved')}
+  catch(err){st[id]=prev;canWrite=false;render();toast('Only the plan owner can change status.')}
+});
+
+function route(){
+  const t=location.hash==='#tracker';
+  $('v-plan').hidden=t;$('v-tracker').hidden=!t;
+  $('nav-plan').removeAttribute('aria-current');$('nav-tracker').removeAttribute('aria-current');
+  $(t?'nav-tracker':'nav-plan').setAttribute('aria-current','page');
+  if(location.hash==='#tracker'||location.hash==='#plan')window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();render();
+
+if(!window.claude){
+  try{const v=JSON.parse(localStorage.getItem(LS)||'{}');for(const k in v)if(['todo','doing','done'].includes(v[k]))st[k]=v[k]}catch(_){}
+  render();$('sync').textContent='Status is saved in this browser.';
+}else{
+const timer=setTimeout(()=>{$('sync').textContent='Showing the starting status. Saved status could not be loaded.'},10000);
+(async()=>{
+  try{
+    db=await window.claude?.use?.('db');
+    if(!db){clearTimeout(timer);$('sync').textContent='Showing the starting status. Sign in to Claude to see live status.';return}
+    db.collection('tasks').onSnapshot(snap=>{
+      clearTimeout(timer);
+      const next=Object.assign({},BASE);
+      snap.docs.forEach(d=>{const v=d.data()?.status;if(['todo','doing','done'].includes(v))next[d.id]=v});
+      st=next;render();
+      $('sync').textContent='Live status. Changes save automatically.';
+    },()=>{clearTimeout(timer);$('sync').textContent='Saved status could not be loaded. Showing the starting status.'});
+  }catch(e){clearTimeout(timer);$('sync').textContent='Showing the starting status.'}
+})();
+}
+}
+</script>
+</body></html>
