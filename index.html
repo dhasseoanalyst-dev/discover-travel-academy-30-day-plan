@@ -152,7 +152,7 @@ summary{align-items:center}
 <p class="tl-note" id="tl-note">Progress comes from the tracker.</p>
 </div>
 <div class="stats">
-<div><b>8</b><span>Clicks from Google, all for the academy's name</span></div>
+<div><b>11</b><span>Clicks from Google since 11 December</span></div>
 <div><b>1 of 7</b><span>Courses with a page of their own</span></div>
 <div><b>9 of 16</b><span>Pages with no main heading (H1)</span></div>
 <div><b>100</b><span>Images with no alt text</span></div>
@@ -160,17 +160,17 @@ summary{align-items:center}
 </div></div>
 
 <section id="today"><div class="w">
-<div class="eh"><h2>Where the site stands</h2><p class="mu">Search Console has data from 11 December 2026 only, so we crawled every page of the site and both subdomains as well.</p></div>
+<div class="eh"><h2>Where the site stands</h2><p class="mu">Search Console has data from 11 December 2026 only, so we also crawled every page of the site and checked its subdomains.</p></div>
 <table>
 <thead><tr><th>Measure</th><th>Today</th></tr></thead>
 <tbody>
-<tr><td>Times shown in Google<small>11–15 December 2026</small></td><td>53</td></tr>
-<tr><td>Clicks from Google<small>Searches for "discover travel academy" and similar</small></td><td>8</td></tr>
+<tr><td>Times shown in Google<small>11–21 December 2026</small></td><td>86</td></tr>
+<tr><td>Clicks from Google<small>Where Google shows the search term, every click was for "discover travel academy"</small></td><td>11</td></tr>
 <tr><td>Sitemap submitted in Search Console<small>multi.discovertravelacademy.com, which no longer loads. The real sitemap isn't submitted</small></td><td>Wrong</td></tr>
 <tr><td>Pages in the real sitemap<small>3 of them are copies of a sample blog post</small></td><td>16</td></tr>
 <tr><td>Courses with their own page<small>Air Ticketing, Visa, AI, Travelpreneur 2.0, Travel Consultant and Operations Executive have none</small></td><td>1 of 7</td></tr>
 </tbody></table>
-<p class="mu" style="margin-top:24px;max-width:68ch">One good sign: Google already shows the homepage near the top for "travel and tourism courses in Chennai" (position 1.8), "ticketing course near me" (1) and "diploma in travel and tourism" (5). There are only a handful of views so far, but it shows Google sees the academy as relevant.</p>
+<p class="mu" style="margin-top:24px;max-width:68ch">One good sign: Google already shows the homepage near the top for "travel and tourism courses in Chennai" (position 1.7), "ticketing course near me" (1) and "diploma in travel and tourism" (5). There are only a handful of views so far, but it shows Google sees the academy as relevant.</p>
 </div></section>
 
 <section id="issues"><div class="w">
@@ -219,7 +219,7 @@ summary{align-items:center}
 <thead><tr><th>What</th><th>By when</th></tr></thead>
 <tbody>
 <tr><td>Details for all seven courses: syllabus, duration, fees, eligibility, certificate and next batch dates</td><td>Week 2</td></tr>
-<tr><td>Decision on the mastery and learn subdomains: which pages should rank in Google</td><td>Week 2</td></tr>
+<tr><td>Decision on the mastery subdomain: should it or the main site rank for Travelpreneur Mastery</td><td>Week 2</td></tr>
 <tr><td>Feedback on the homepage design</td><td>Week 3</td></tr>
 <tr><td>Student success stories, class and event photos, and video testimonials</td><td>Week 3</td></tr>
 <tr><td>Feedback on the course page content</td><td>Week 4</td></tr>
@@ -274,9 +274,9 @@ const iss=[
 ['h','The academy\'s name is spelled two ways','Every page title says "Discovery Travel Academy", but the brand, logo and social profiles say "Discover Travel Academy". Google and AI tools may treat them as two different names.'],
 ['m','The one course page sends mixed signals','The URL and title say Travelpreneur Mastery, the H1 says "Travelpreneur Launchpad", and the meta description is only "Discover Travel Academy (DTA)".'],
 ['m','The blog holds three copies of a sample post','"Visa-Free Countries for Indians: Sample 1, 2 and 3" are the same article three times. It is duplicate content, and it is written for tourists, not for people looking for a course.'],
-['m','Schema doesn\'t describe an academy','Pages are marked up as "Article", there is no EducationalOrganization or LocalBusiness schema on the homepage, and no Course schema. These are what help Google, and AI answers, show courses, location and reviews.'],
+['m','Schema is incomplete','The site has basic academy schema, but it uses the name "Discovery Travel academy" and has no address. The course page is marked up as an "Article", with no Course schema. Completing this helps Google and AI tools understand the courses and the location.'],
 ['m','Pages that shouldn\'t be in Google are open to it','The internship thank-you page and the blog category page are indexable and add nothing for searchers.'],
-['l','Heavy pages and missing alt text','The homepage loads 37 scripts and 43 stylesheets (Elementor), and the Courses page took 6 seconds in one test. 100 of 203 images have no alt text.'],
+['l','Heavy pages and missing alt text','The homepage loads 37 scripts and 43 stylesheets (Elementor). 100 of 203 images have no alt text.'],
 ['l','Small details that cost trust','The footer still says © 2024, "Visa Xpert Bluprint" is misspelled, the latest event listed is from December 2025, and the mastery landing page has no meta description.']];
 const SEV={h:'High',m:'Medium',l:'Low'};
 $('iss').innerHTML=iss.map(([s,a,b])=>`<details><summary><span class="tt">${esc(a)}</span><span class="sev ${s==='h'?'h':''}">${SEV[s]}</span></summary><p>${esc(b)}</p></details>`).join('');
@@ -287,11 +287,11 @@ $('kw').innerHTML=kw.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>
 const OWN={gs:'Growth Strategist',des:'Design vendor',dta:'DTA team'};
 const weeks=[
 {s:'Fix the basics',d:'Days 1–7',h:'Audit fixes, tracking and research',del:'SEO audit, fixed Search Console setup and the keyword research',tasks:[
-['w1a','SEO audit of every page and both subdomains','gs',1],['w1b','WordPress admin and Google Analytics access received','dta'],['w1c','Submit the real sitemap in Search Console and remove the old multi. sitemap','gs'],['w1d','Enquiry tracking in Google Analytics: form, WhatsApp and phone clicks','gs'],['w1e','Fix the name to "Discover Travel Academy" in every page title','gs'],['w1f','Remove the three sample blog posts and keep the thank-you page out of Google','gs'],['w1g','Keyword research: travel and tourism, air ticketing and IATA, visa, travel business, travel consultant courses','gs'],['w1h','Competitor benchmark: Institute of Airlines & Travel Agencies, Orient Flights, PTC Aviation, Air Grace','gs']]},
+['w1a','SEO audit of every page and the subdomains','gs',1],['w1b','WordPress admin and Google Analytics access received','dta'],['w1c','Submit the real sitemap in Search Console and remove the old multi. sitemap','gs'],['w1d','Enquiry tracking in Google Analytics: form, WhatsApp and phone clicks','gs'],['w1e','Fix the name to "Discover Travel Academy" in every page title','gs'],['w1f','Remove the three sample blog posts and keep the thank-you page out of Google','gs'],['w1g','Keyword research: travel and tourism, air ticketing and IATA, visa, travel business, travel consultant courses','gs'],['w1h','Competitor benchmark: Institute of Airlines & Travel Agencies, Orient Flights, PTC Aviation, Air Grace','gs']]},
 {s:'Homepage structure',d:'Days 8–14',h:'Keyword map and homepage SEO structure',del:'Keyword map, course page template and the homepage SEO structure',tasks:[
-['w2a','Site structure: a page for each of the seven courses, plus blog categories','gs'],['w2b','Keyword map: one target search per page','gs'],['w2c','On-page fixes on the live site: H1s, titles, meta descriptions and alt text','gs'],['w2d','Course page template: outcomes, syllabus, duration, fees, batches, FAQs and Course schema','gs'],['w2e','Details for all seven courses','dta'],['w2f','Decision on the mastery and learn subdomains','dta'],['w2g','Homepage SEO structure handed to our design vendor: sections, headings, content, links and schema','gs',1]]},
+['w2a','Site structure: a page for each of the seven courses, plus blog categories','gs'],['w2b','Keyword map: one target search per page','gs'],['w2c','On-page fixes on the live site: H1s, titles, meta descriptions and alt text','gs'],['w2d','Course page template: outcomes, syllabus, duration, fees, batches, FAQs and Course schema','gs'],['w2e','Details for all seven courses','dta'],['w2f','Decision on the mastery subdomain','dta'],['w2g','Homepage SEO structure handed to our design vendor: sections, headings, content, links and schema','gs',1]]},
 {s:'Homepage design',d:'Days 15–21',h:'Homepage design starts',del:'Homepage design reviewed and the course page content written',tasks:[
-['w3a','Our design vendor starts the new homepage, using our SEO structure','des',1],['w3b','SEO review of the homepage design','gs'],['w3g','Feedback on the homepage design','dta'],['w3c','Content for the six missing course pages','gs'],['w3d','Schema: EducationalOrganization and LocalBusiness on the homepage, Course on each course page','gs'],['w3e','Google Business Profile: category, services for each course, photos and weekly posts','gs'],['w3f','Student success stories, class and event photos','dta']]},
+['w3a','Our design vendor starts the new homepage, using our SEO structure','des',1],['w3b','SEO review of the homepage design','gs'],['w3g','Feedback on the homepage design','dta'],['w3c','Content for the six missing course pages','gs'],['w3d','Schema: correct name and address on the academy schema, Course schema on each course page','gs'],['w3e','Google Business Profile: category, services for each course, photos and weekly posts','gs'],['w3f','Student success stories, class and event photos','dta']]},
 {s:'Pages live',d:'Days 22–30',h:'Course pages, content and review',del:'Course pages live, homepage ready to launch and the month 2 plan',tasks:[
 ['w4a','Course pages published and linked from the homepage and /courses/','gs',1],['w4b','Feedback on the course page content','dta'],['w4c','Homepage design built and checked by us before it goes live','des'],['w4d','First four blog articles: becoming a travel agent, IATA course guide, travel agency licence in India, careers in travel','gs'],['w4e','Speed fixes: image sizes and unused scripts','gs'],['w4f','Review process: ask every batch for a Google review','gs'],['w4g','30-day review call and the month 2 plan','gs']]}];
 const BASE={w1a:'done',w1b:'done'};
